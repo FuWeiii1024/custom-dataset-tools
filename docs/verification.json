@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "checked_on": "2026-10-21",
+  "unit_tests": {
+    "run": 10,
+    "passed": 10,
+    "skipped": 0
+  },
+  "documented_cli_examples": 6,
+  "gui_smoke": {
+    "status": "pass",
+    "display": "Xvfb",
+    "actions": [
+      "mark OK",
+      "add Unicode note",
+      "mark rejected",
+      "zoom",
+      "save and close",
+      "reload CSV"
+    ]
+  },
+  "checks": [
+    "variant alignment and group-disjoint deterministic splits",
+    "copy/hardlink/symlink outputs",
+    "dry-run and missing-pair preflight",
+    "review pairing and Unicode CSV roundtrip",
+    "0/90 degree crop orientation and boundary coverage",
+    "known 3-4-5 pixel distance and periodic yaw",
+    "finite/nonfinite heatmap input",
+    "quality blur/color checks and corrupt-file CSV",
+    "contact-sheet row count"
+  ],
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "Pillow": "12.2.0",
+    "opencv": "4.11.0"
+  },
+  "examples": "synthetic; not localization benchmark results"
+}

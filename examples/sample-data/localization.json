@@ -1,0 +1,36 @@
+{
+  "title": "Synthetic localization example",
+  "map": "map.png",
+  "meters_per_pixel": 1.25,
+  "gt_xy": [
+    260,
+    230
+  ],
+  "gt_yaw_deg": 10,
+  "predictions": [
+    {
+      "name": "initial",
+      "xy": [
+        340,
+        310
+      ],
+      "yaw_deg": 40
+    },
+    {
+      "name": "step 1",
+      "xy": [
+        290,
+        245
+      ],
+      "yaw_deg": 15
+    },
+    {
+      "name": "step 2",
+      "xy": [
+        270,
+        235
+      ],
+      "yaw_deg": 12
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "prepared_on": "2026-10-21",
+  "sources": [
+    {
+      "path": "WeatherSim/split_weather_dataset.py",
+      "sha256": "199be45a3cb541a4dce324893d0d68c9182fa55a859c1a1a00a23e0ae729930e"
+    },
+    {
+      "path": "WeatherSim/prepare_restormer_deraining.py",
+      "sha256": "7fb158f193b84c9020b76bc267eb94a03dfc9bf789196e18ef41a39806b0da75"
+    },
+    {
+      "path": "Datasets/CityRSI/scripts/view_pairs.py",
+      "sha256": "adf702eda4a64f1e087416ae0b09f936bc030d384246d4af04c7391c0546eb75"
+    },
+    {
+      "path": "Datasets/CityRSI/scripts/quant_screen.py",
+      "sha256": "f9df1dbc41defbb2337b0a6374095ced50af25c3c154aef2f8b71ddf6793116f"
+    },
+    {
+      "path": "Datasets/CityRSI/scripts/make_overview.py",
+      "sha256": "7945e03f4533e2ffc69574edd294bd2fd63b18772e1a9b82dc56fe186ec646b5"
+    },
+    {
+      "path": "Agent/tools/satellite_renderer.py",
+      "sha256": "3c80a6290b7dc447289046b9e2d7e36f0fac61dbd8e376dd605ee6c7e75fc19b"
+    },
+    {
+      "path": "Agent/tools/visualization.py",
+      "sha256": "1d6a4e39c5aa4bd6ef4e9b2a89e9a50fe60f9770bfe17986ad809ce63c55f21b"
+    }
+  ],
+  "published_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "8f507a9b46474392c2b8399acf063d912de1458dd3c6daf6b38159809ab5ff8a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "01d9e2e64c4afffd4070e728d36343d3f1e4ac28f43a41c8fb8c68cd14841eb5"
+    },
+    {
+      "path": "dataset-tools/README.md",
+      "sha256": "a04a64c8fa8d4f94e501e82e5c6863ab2c57f345d8fc6f86ce758bb270453780"
+    },
+    {
+      "path": "dataset-tools/image-quality/README.md",
+      "sha256": "aa35b3cc795cd0d36f759343eae6152c9bd318432b447e3e333505cf8b8ea085"
+    },
+    {
+      "path": "dataset-tools/image-quality/contact_sheet.py",
+      "sha256": "5464d46c9a81c9be14f7cb3bf9adf85e1017ec49edf73e789d42fb01a64650b5"
+    },
+    {
+      "path": "dataset-tools/image-quality/quality_report.py",
+      "sha256": "1a2dea2fb60eb9150e7d43a5ea9e00033b2d12aea2aa7b523498546563dc0a88"
+    },
+    {
+      "path": "dataset-tools/pair-reviewer/README.md",
+      "sha256": "8381240b30126b53a622524113df757db643039015ce3821fa8666fe4d4a93c1"
+    },
+    {
+      "path": "dataset-tools/pair-reviewer/review_pairs.py",
+      "sha256": "b40f8c62ffb521cf5e02f8177fb57046ddf60d8c8552d5aa09aacfde82f2dcfa"
+    },
+    {
+      "path": "dataset-tools/paired-split/README.md",
+      "sha256": "1d6d3e4fa5a7b70aed2516f51b297cefbe4fc29fcdb01bdda6d1c5de49f87764"
+    },
+    {
+      "path": "dataset-tools/paired-split/split_pairs.py",
+      "sha256": "7242322a9fbc41f8e02a127ed757a7fb89a566e085b0c4fa7cca448ec17155c4"
+    },
+    {
+      "path": "docs/tool-origins.md",
+      "sha256": "f3d81f722c130f5f41d22a01c02fe15f5a041ae563eeaa1648510617ee163071"
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "e7178354dc05ccd61c2be273ff0c31d3890c47e30b91c0672144105bf39a27dd"
+    },
+    {
+      "path": "examples/make_examples.py",
+      "sha256": "f8e8a26de7d54683a49cf90c4318a86a185e444ff9350d04489c692ea4afb901"
+    },
+    {
+      "path": "examples/previews/contact-sheet.jpg",
+      "sha256": "728bd1888d441402142aee73184a6fcde122961954d6ef0dd2c6c1fd0de4e371"
+    },
+    {
+      "path": "examples/previews/localization.jpg",
+      "sha256": "9ebbe6420af38675745bd55c098bf17461842645c4d752e3fa6c1fd18315a6aa"
+    },
+    {
+      "path": "examples/previews/localization.jpg.csv",
+      "sha256": "f7caf9ca391f41c0aaf2eadbeb6a958c8c17965733dc882f668299fd0ae6b4a7"
+    },
+    {
+      "path": "examples/previews/pair.jpg",
+      "sha256": "7071ab34c8fefec45a7369bfe6db43404d3a64150c03128df3b82d28a66272df"
+    },
+    {
+      "path": "examples/previews/pose-crop.png",
+      "sha256": "571da8143225878bd8e3440a104e84e494f8e1af95f4c63aef1e53bdd3ce09c7"
+    },
+    {
+      "path": "examples/previews/pose-crop.png.json",
+      "sha256": "baa4097df5d85f912b29e4cf29fb3c152a0c0dc90be850f5493d7ed5ddfa5309"
+    },
+    {
+      "path": "examples/sample-data/groups.csv",
+      "sha256": "8b3e2a8cacace7d48c73d437590af032eda0f198107923a81db0890e0278c28a"
+    },
+    {
+      "path": "examples/sample-data/localization.json",
+      "sha256": "b64acf7dc21fa8f97cc329cae2a54ed3f5f608e8bd70b2ef6893e15bc3d04254"
+    },
+    {
+      "path": "examples/sample-data/map.png",
+      "sha256": "0c794f49986d0b3f109b115ad1991cf264e8f2de4517a39261a6089e6d46a78f"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_00.png",
+      "sha256": "d5fc0bbb80859e1fd1e0526a3d3c73f1f8a4d77f3143f23912de2946a2e1f576"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_01.png",
+      "sha256": "84c206e20f3ea12519687dc442706285fdc7bce04a00451484ab39b00e8a5608"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_02.png",
+      "sha256": "bec9f4ce88a3bf6f1f0d28397ea086db043d17fe80c59b757e448bd4f521bc6d"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_03.png",
+      "sha256": "3691b88623ec2dcb1f9bc9b3af246b0514dc2e93af30d04812546974753aa314"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_04.png",
+      "sha256": "dce4de5a20d3bed52be19c6baadf092fb8f5ce6394892b30c39819e13f0bc8f3"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_05.png",
+      "sha256": "8d92d9711181b818dd5b38b5513dae68a5fdbc1f6d92ad179ff3c33671f21c92"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_06.png",
+      "sha256": "74060bb7b294446efcb6eb1adc28cf82ea663eac315f4c0c9b3b9b5f0dd6352f"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_07.png",
+      "sha256": "64a2f539ac639009afed5e5d5168d98a8a1cf4f8f0edae274c1a7a8a9e47d62c"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_08.png",
+      "sha256": "5566afd5ee7307e910d1b866065f4ab354cfca6e20ab1980d03046bc99fbf961"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_09.png",
+      "sha256": "84138ff1c685bad8c085ae7c24a52d197e93da75b622dd45d6a972d8fac9db64"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_10.png",
+      "sha256": "006ee69f7193d5f97d45dabfa7fc4fa48a9a9fa94253c423dc98defa1f313a42"
+    },
+    {
+      "path": "examples/sample-data/pairs/clean/sample_11.png",
+      "sha256": "755b3a76c150799bcdfbb55cbf6d509c6a18f7885fb8a1cbe913f245a99f334d"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_00-processed.png",
+      "sha256": "610a19abf989826cea27a147b2711a0ad557293a816f2c2f77dba3c0d87a3dd5"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_01-processed.png",
+      "sha256": "73a52b3c53665d7515796d55ce7c5e1c8df67f154ee30e1c5d961e702a8419c8"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_02-processed.png",
+      "sha256": "d450bfe2d0d09c3aa39bdf094ffbf90b2aba76f90be327c06181332c6bdfd40f"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_03-processed.png",
+      "sha256": "2970798f896104195e418bd7cd02101db2fe6f6dce4d7c2af3748f4b25793a44"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_04-processed.png",
+      "sha256": "55152e5db810beadd072dbdee409942274530ce9eb6f81f7ea0cd90f30ad4b7f"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_05-processed.png",
+      "sha256": "ec6a68cd55571ba58a6967260391b4ee7cb8467ff81822a2d4f12ecff690b991"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_06-processed.png",
+      "sha256": "3ab3add0439e4a55f5e38af6b2b7d5e69b06aa994fd57dfe9d2a1b230b640052"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_07-processed.png",
+      "sha256": "134a4795f79e5ba76868b3e67100ccd6d8c496b4485de7343610d8f139ecaa71"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_08-processed.png",
+      "sha256": "40681d5f8f676cc9b02a2763c8bf152e2d88a5f1eafff01d0701566312f72e22"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_09-processed.png",
+      "sha256": "38c6f41acb07010e8cf718ac66eb0073f71a2034415c1c18d8e89b695730ff40"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_10-processed.png",
+      "sha256": "51e86820867b29c51f834c38d48e5e8099fbeb5ca50b8f18844f1e5e4f1e8332"
+    },
+    {
+      "path": "examples/sample-data/pairs/processed/sample_11-processed.png",
+      "sha256": "65a97537f8626cc571922b02860887229ebeaab65a0c2f88e232ad76323264d0"
+    },
+    {
+      "path": "geo-tools/README.md",
+      "sha256": "989bd74723401ef37149580f7f1ade3e8f725caa3a0753361cce803d54363be5"
+    },
+    {
+      "path": "geo-tools/localization-visualization/README.md",
+      "sha256": "7e82afc31b672d24a2c5aac3f78e3be9a98e945c3b049d0673bd2142db047f2f"
+    },
+    {
+      "path": "geo-tools/localization-visualization/plot_localization.py",
+      "sha256": "cfbe6e42fcff0c0b6f79592824155ec40d31da9fcc26a8d47ed13c4247e259ab"
+    },
+    {
+      "path": "geo-tools/localization-visualization/visualization.py",
+      "sha256": "0db65799c56674949daead2b7beb9fc5827b2dc42c112d26d20173149991c3e7"
+    },
+    {
+      "path": "geo-tools/pose-cropper/README.md",
+      "sha256": "ed8b236093830baf19f58fead5cf8d6565fd267bd6383bd6ad5a643cd3b12e3b"
+    },
+    {
+      "path": "geo-tools/pose-cropper/crop_reference.py",
+      "sha256": "2d9d1c9a6d2515e6e9092ca9891cfe36695a0ae6aabf15fd417f186b0620579f"
+    },
+    {
+      "path": "geo-tools/pose-cropper/satellite_renderer.py",
+      "sha256": "3c80a6290b7dc447289046b9e2d7e36f0fac61dbd8e376dd605ee6c7e75fc19b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "383f2a7475c2a1778848e1226d4958c262f047eeb55d7e41ee3390d4f95ba95a"
+    },
+    {
+      "path": "tests/test_gui.py",
+      "sha256": "d5cdb44872e258d488be9265d3f8c10fad2b9897a8b3f024dd1ff82d143391d1"
+    },
+    {
+      "path": "tests/test_tools.py",
+      "sha256": "a47cfde3c0a53d4b6e6ac987933129f46e1076651600db2bf74cad55e62b0d3e"
+    }
+  ],
+  "pose_renderer_copied_exactly": true
+}

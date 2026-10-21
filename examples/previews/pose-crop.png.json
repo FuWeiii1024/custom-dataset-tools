@@ -1,0 +1,20 @@
+{
+  "mode": "prediction_conditioned_top1",
+  "center_satellite_pixel_xy": [
+    260.0,
+    230.0
+  ],
+  "predicted_yaw_deg_clockwise_from_north": 35.0,
+  "ground_footprint_m": 160.0,
+  "map_extent_m": 640.0,
+  "footprint_pixels": 128.0,
+  "source_size_pixels": [
+    512,
+    512
+  ],
+  "output_size_pixels": [
+    256,
+    256
+  ],
+  "valid_pixel_fraction": 1.0
+}
