@@ -3,3 +3,22 @@ __pycache__/
 .venv/
 /output/
 .pytest_cache/
+
+# Local credentials and private audit inputs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.jks
+credentials*.json
+secrets*.json
+secrets*.yaml
+secrets*.yml
+.private/
+.private-audit*/
+privacy-blocklist.txt
+private-terms.txt
