@@ -10,7 +10,8 @@ SUPPORT_FORMATS = ('.png', '.jpg', '.jpeg', '.gif', '.bmp', '.tiff', '.tif')
 ## Get_img_name.py
 快速获取文件夹中图片的名字
 
+## 天气模拟（Weather Simulation）
 
+[天气模拟代码、安装和运行说明](weather-simulation/README.md)：雨、雾、雪、暗光四类天气，每类轻、中、重三档；附 8 个场景共 96 张模拟结果的对比图，可运行代码生成单张结果。
 
-
-
+![天气模拟效果总览](weather-simulation/examples/rendered/overview_all_weather_levels.jpg)

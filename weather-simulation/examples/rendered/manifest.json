@@ -1,0 +1,2621 @@
+{
+  "preset_id": "weather_levels_v2_final_20260917",
+  "parameter_fingerprint": "70bf12d7ba06aea8e3334063fbf567d3fe0864f2e4207173158f38a403d0f6b6",
+  "preset_sha256": "f47b146b114af6a69d2d0d52c1b736ab1531cf5351b3d25d8376659360002905",
+  "seed": 20260917,
+  "sample_count": 8,
+  "weather_image_count": 96,
+  "weather_types": [
+    "rain",
+    "fog",
+    "snow",
+    "dark"
+  ],
+  "severity_levels": [
+    "mild",
+    "moderate",
+    "heavy"
+  ],
+  "image_format": "lossless PNG (dataset generators use JPEG quality=95, subsampling=0)",
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "Pillow": "12.2.0",
+    "scikit_image": "0.25.2"
+  },
+  "records": [
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "c63aecea040f92fbc14b9ff31e90b9ec5aa4dbb7d13ab4ad2a37a5e566cc4d02",
+      "random_seed": 9654856724030744195,
+      "ssim": 0.864873095465664,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 159,
+        "streak_slant": -0.08583661455320496,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.357696533203125
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "669d3a47ec08d7f262b58b513fdb0a68ceb05374143e5b907ce3c0030b510684",
+      "random_seed": 9654856724030744195,
+      "ssim": 0.6456248350718728,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 278,
+        "streak_slant": -0.08583661455320496,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.5581207275390625
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "992dfa7c0bee4a83e5029c0639c5820f499ca09b1d36b4e09904cc66af6e86f9",
+      "random_seed": 9654856724030744195,
+      "ssim": 0.4822973955880892,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 377,
+        "streak_slant": -0.08583661455320496,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.713287353515625
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "4e53d7a0dc647f2baef4931be155179f23f44ffc5a25f9c736fb87032ee63078",
+      "random_seed": 4067207096007068816,
+      "ssim": 0.8334630831611444,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6787244766531881,
+        "transmission_range": [
+          0.5587244629859924,
+          0.7987244725227356
+        ],
+        "blur_sigma": 0.6908353177225404
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "aae6f31d6d597f130fdcf6ab46e67f8cb12f4de354af290f20477da78ff03887",
+      "random_seed": 4067207096007068816,
+      "ssim": 0.6072650712430465,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.43568511617507216,
+        "transmission_range": [
+          0.2756851315498352,
+          0.5956851243972778
+        ],
+        "blur_sigma": 1.1882168370718376
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "82aed2e8ce57aa79713aaaf97c0ec36ce8ea1abeabc764a0a781248a40b2aae4",
+      "random_seed": 4067207096007068816,
+      "ssim": 0.4677486738720619,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.2887244766531881,
+        "transmission_range": [
+          0.12872448563575745,
+          0.4487244784832001
+        ],
+        "blur_sigma": 1.535598356421135
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "ff1e94a97b86e1c5cf96ae78819bd1a4ff22e0ea9fe9cb631300252709c3bbd9",
+      "random_seed": 16871046632503077419,
+      "ssim": 0.8034967933428159,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.07128465920686722,
+          "roof": 0.3863949775695801,
+          "vegetation": 0.007742340210825205,
+          "other": 0.5345780849456787
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 20
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "ead081a01058b8f5b04250ae66646efaf5acba9f2b61a2fe91aa375f99d88f2e",
+      "random_seed": 16871046632503077419,
+      "ssim": 0.7395654296501369,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.07128465920686722,
+          "roof": 0.3863949775695801,
+          "vegetation": 0.007742340210825205,
+          "other": 0.5345780849456787
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 30
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "f5aa71730a98affbba1b6aea90e14284c6e6a575d2733b7500f23222c5271739",
+      "random_seed": 16871046632503077419,
+      "ssim": 0.6722881503343469,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.07128465920686722,
+          "roof": 0.3863949775695801,
+          "vegetation": 0.007742340210825205,
+          "other": 0.5345780849456787
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 54
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "0cc206c5c7f764466c9ee014b46b11f4f673cac3dbf8e7ce8e81782e68491b06",
+      "random_seed": 6040278725145322321,
+      "ssim": 0.5426293119962537,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.7092068045771374,
+        "gain": 0.7391595904234216,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.7503404862791483
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "40cab86226b58306e8d8637db7cf77d56f169471109a5c64ac5c5286617dc429",
+      "random_seed": 6040278725145322321,
+      "ssim": 0.17870800044027815,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.4417240065387675,
+        "gain": 0.493385275453666,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.2904766807908075
+      }
+    },
+    {
+      "sample_index": 0,
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "city": "Curitiba",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/00_025_Curitiba_r01_t00_w007.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/00_025_Curitiba_r01_t00_w007.png",
+      "snow_surface_map": "diagnostics/snow_surface/00_025_Curitiba_r01_t00_w007.png",
+      "input_sha256": "2186edf4634893d6d82af1b0284341e3338dda998abadb2e21b4edd83c741342",
+      "output_sha256": "68f9e7459c2da5ac0c110c5fb9de901e57f2e0be79b3ef507dd3b1a32a4ffb86",
+      "random_seed": 6040278725145322321,
+      "ssim": 0.06043744228274278,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 3.2742412085003982,
+        "gain": 0.32070822036293284,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.7006809725582963
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "a6719a104ed6f799b146e00efc90ff04d5befdaf846b4fb2792e5e6b9268692a",
+      "random_seed": 18439001710722564144,
+      "ssim": 0.8531263240081693,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 119,
+        "streak_slant": 0.09563780419810308,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3648681640625
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "ea843b749947f10d2bb54864d54d94191ea17980294515c52c6358489eaa2344",
+      "random_seed": 18439001710722564144,
+      "ssim": 0.6100388093368915,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 214,
+        "streak_slant": 0.09563780419810308,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.57159423828125
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "afd7f70f3e46baf0271ca5c23024d83d7e9f57e31ab88f36aa4bc30eca6a8816",
+      "random_seed": 18439001710722564144,
+      "ssim": 0.4304758062492822,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 290,
+        "streak_slant": 0.09563780419810308,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.7228240966796875
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "41a2ae77166c6dad8eb22127922932dcbe1cba531e9d5b355b7068c098debed4",
+      "random_seed": 1735496707611092304,
+      "ssim": 0.8526682899627858,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6567618277856667,
+        "transmission_range": [
+          0.5367618203163147,
+          0.7767618298530579
+        ],
+        "blur_sigma": 0.46710931037897996
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "a6cc96e9556d4819218d466b72f4aeca9ca0a771b4107c45aba3901a7bd5d147",
+      "random_seed": 1735496707611092304,
+      "ssim": 0.5867178534546439,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.410584946040762,
+        "transmission_range": [
+          0.2505849599838257,
+          0.5705849528312683
+        ],
+        "blur_sigma": 0.9005691133444028
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "2fefd1ec342f43ea18e0806d2d007b2c0c49a1b374a18398bd73da7026324fe4",
+      "random_seed": 1735496707611092304,
+      "ssim": 0.4248550999267078,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.2667618277856667,
+        "transmission_range": [
+          0.10676184296607971,
+          0.42676183581352234
+        ],
+        "blur_sigma": 1.1840289163098257
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "c48d8d27b77e9a424a617558e52af42b0031b92b1ad415216a0af20e30ea20ae",
+      "random_seed": 8440074830169094245,
+      "ssim": 0.8683021429518881,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12354272603988647,
+          "roof": 0.18239888548851013,
+          "vegetation": 0.028648216277360916,
+          "other": 0.6654102206230164
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 19
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "2bcb297ab29f09d5d0da16dfa91f3195cc0a415409248949e1e68b28c5e3d4f1",
+      "random_seed": 8440074830169094245,
+      "ssim": 0.8072612326502879,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12354272603988647,
+          "roof": 0.18239888548851013,
+          "vegetation": 0.028648216277360916,
+          "other": 0.6654102206230164
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 29
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "4a497ccbb72794b29c84d6edcbee16860a51a9b581d76fc40a3b1e3ce767593f",
+      "random_seed": 8440074830169094245,
+      "ssim": 0.7311772370461865,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12354272603988647,
+          "roof": 0.18239888548851013,
+          "vegetation": 0.028648216277360916,
+          "other": 0.6654102206230164
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 52
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "b642bf4a6a0c2c7af971cecac5535dca63cf538ba03863a497dd33053adf9d74",
+      "random_seed": 16361620482252611684,
+      "ssim": 0.5711919796683494,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.7496187450528489,
+        "gain": 0.8025976601337991,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.8410544848957239
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "83cf7f6c8e596e798604ba3f7078001c194709a4151e04de7d00d47c9e422faf",
+      "random_seed": 16361620482252611684,
+      "ssim": 0.16764956845646128,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.4994553500754986,
+        "gain": 0.5613546358576419,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.4174762788540134
+      }
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "city": "Hangzhou",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/01_003_Hangzhou_r11_t02_w003.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/01_003_Hangzhou_r11_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/01_003_Hangzhou_r11_t02_w003.png",
+      "input_sha256": "8ab7186659cd39232716d5232c05e5efc0fb03bd58092a97b3cea53a3cbbd1b6",
+      "output_sha256": "978f7df5435ebfc142ec8ebb3e35ccbf60dc4d0f91da8d0769835d75ec74ce08",
+      "random_seed": 16361620482252611684,
+      "ssim": 0.0427738683410955,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 3.349291955098148,
+        "gain": 0.37508370868611357,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.8821089697914477
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "0ca2061fc7ce1ec4fb9810db90a211c50f19d18839f0985655d6490af458483a",
+      "random_seed": 8438731270897902334,
+      "ssim": 0.8382182399667314,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 125,
+        "streak_slant": 0.26074833171344314,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3648834228515625
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "1d7e54d372325d13c885da6bd471b646a857f426ac578b939494f847616ac262",
+      "random_seed": 8438731270897902334,
+      "ssim": 0.5464364071617814,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 224,
+        "streak_slant": 0.26074833171344314,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.5699462890625
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "c181d8ec3be81f8f0e09c058d6054bd59c7f1846a75288dca670a51303c7b01f",
+      "random_seed": 8438731270897902334,
+      "ssim": 0.33079494946006127,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 303,
+        "streak_slant": 0.26074833171344314,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.722259521484375
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "dee003ecb5b2ce84ecca5f0caeb185e8be969f40ce21a5ffdb3dfb982f997886",
+      "random_seed": 6668033453263247173,
+      "ssim": 0.7442958705628709,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.5990162815545751,
+        "transmission_range": [
+          0.4790163040161133,
+          0.7190163135528564
+        ],
+        "blur_sigma": 0.6122267640510828
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "3f6c6344191f41c4460aa3367fc99836b573b2dd2276b229f9086abb9a8bd4f0",
+      "random_seed": 6668033453263247173,
+      "ssim": 0.4320912344929993,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.3445900360623715,
+        "transmission_range": [
+          0.18459004163742065,
+          0.5045900344848633
+        ],
+        "blur_sigma": 1.0871486966371064
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "c1a7cb655e3519aac7c601168f3132a95034979ce2e843f1313d9aab87926aec",
+      "random_seed": 6668033453263247173,
+      "ssim": 0.2813084359104355,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.20901628155457508,
+        "transmission_range": [
+          0.05999999865889549,
+          0.36901628971099854
+        ],
+        "blur_sigma": 1.4120706292231302
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "8b86fa7cc842bff3b36f82c3dec4d2ea457e1347a9f000244b21da825ba8c3aa",
+      "random_seed": 875222364332356780,
+      "ssim": 0.8368567680328107,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.05470334738492966,
+          "roof": 0.3544241189956665,
+          "vegetation": 0.05494949221611023,
+          "other": 0.5359230637550354
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 28
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "452b691a6a8f8c1f5dfe7c37a5214c2055b567c712c11bdd54218cbea31c5c2e",
+      "random_seed": 875222364332356780,
+      "ssim": 0.7773659819755196,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.05470334738492966,
+          "roof": 0.3544241189956665,
+          "vegetation": 0.05494949221611023,
+          "other": 0.5359230637550354
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 41
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "c767610396ab6e2ec586d70e26164f3a0a78fd511f8ab3d98d71c1347bb2f78e",
+      "random_seed": 875222364332356780,
+      "ssim": 0.707923867752739,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.05470334738492966,
+          "roof": 0.3544241189956665,
+          "vegetation": 0.05494949221611023,
+          "other": 0.5359230637550354
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 70
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "a029f66eb7f1148b99ffca6ca08ff5a8d8fd9a4afc104e363047c5a1ac48ce03",
+      "random_seed": 15265740642593785251,
+      "ssim": 0.7050941921584197,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.4860271596452819,
+        "gain": 0.8140749788456908,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.6954240580153792
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "e9e210a6fabe8feffaa10115ee830fbcd232deaae0623d2ee98e6ac5d6cb0a1d",
+      "random_seed": 15265740642593785251,
+      "ssim": 0.26350645351445534,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.122895942350403,
+        "gain": 0.5736517630489544,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.2135936812215309
+      }
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "city": "Karachi",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/02_004_Karachi_r11_t01_w002.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/02_004_Karachi_r11_t01_w002.png",
+      "snow_surface_map": "diagnostics/snow_surface/02_004_Karachi_r11_t01_w002.png",
+      "input_sha256": "9febd23006060b1902fc80346d2a68e972028b3a8eff30a50359ba92c00e9293",
+      "output_sha256": "d4d3feff6c2482e2faef6a7f21eb5065a8cd5ac3a34239957f7d3e15af8121b8",
+      "random_seed": 15265740642593785251,
+      "ssim": 0.08242245813362846,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.859764725055524,
+        "gain": 0.3849214104391636,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.5908481160307584
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "2f1ca9f88a649e9e1b5e1e511fd401a568fdbe861ec49a009aa12312d5cb4b47",
+      "random_seed": 15938586043433633346,
+      "ssim": 0.8377164665593236,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 139,
+        "streak_slant": 0.31961138572125936,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3627777099609375
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "a72b031e54c414fdd8f5cb1fb228207d804f0be79df3e57b2470050f13581009",
+      "random_seed": 15938586043433633346,
+      "ssim": 0.5815617770638554,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 246,
+        "streak_slant": 0.31961138572125936,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.564239501953125
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "dd5a307e6d898e2a1f3c21bd6382350cbed0aa622c511189afc5854f1ec3e75a",
+      "random_seed": 15938586043433633346,
+      "ssim": 0.3960349488829489,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 333,
+        "streak_slant": 0.31961138572125936,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.7188262939453125
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "fdd283b0f87ba7624872619dc51cddd79000baac2676c0872ae317d1ac644e23",
+      "random_seed": 308883784384791786,
+      "ssim": 0.7214214406507223,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.674565035043861,
+        "transmission_range": [
+          0.5545650124549866,
+          0.7945650219917297
+        ],
+        "blur_sigma": 0.6132509699070645
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "32b6d9cb8a7ce8bf838554ae0131a75d2327a4a3cebf8f7158f3e4051c8c89fe",
+      "random_seed": 308883784384791786,
+      "ssim": 0.414583441417597,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.43093146862155546,
+        "transmission_range": [
+          0.2709314823150635,
+          0.5909314751625061
+        ],
+        "blur_sigma": 1.0884655327376542
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "5ea63634f72b06473b2c343c28004b2703a56c412a03a12b3eacc0b91686462f",
+      "random_seed": 308883784384791786,
+      "ssim": 0.2869429871015256,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.284565035043861,
+        "transmission_range": [
+          0.12456503510475159,
+          0.4445650279521942
+        ],
+        "blur_sigma": 1.4136800955682443
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "cf3f80194742495ecc83e14b2a5d28d04cd7e47f49191c57e80087daa87591f6",
+      "random_seed": 5781085258909014893,
+      "ssim": 0.8351329901549728,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12367021292448044,
+          "roof": 0.2276727706193924,
+          "vegetation": 0.007600671611726284,
+          "other": 0.6410564184188843
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 28
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "0dee4efd310775afc6b151fd9df0a7e155bb2f8adc6b6b256076b30e17f3d83c",
+      "random_seed": 5781085258909014893,
+      "ssim": 0.7771023908706877,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12367021292448044,
+          "roof": 0.2276727706193924,
+          "vegetation": 0.007600671611726284,
+          "other": 0.6410564184188843
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 42
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "f33577a279bc91053b338489b483958b710afb779af85439a92f0d89481d86c2",
+      "random_seed": 5781085258909014893,
+      "ssim": 0.711428222288275,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.12367021292448044,
+          "roof": 0.2276727706193924,
+          "vegetation": 0.007600671611726284,
+          "other": 0.6410564184188843
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 71
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "22f171d3bfaa99142acbc6a5962321c97ae6568b69f50b00e96992bd7ec2ff6f",
+      "random_seed": 17584355155638533237,
+      "ssim": 0.501497180122517,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.647631350144624,
+        "gain": 0.6848672207073603,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.7977809070116251
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "238c72af0eeed5f5fe7d07e958c444df76b45ee67756bb490c2164857e2b9033",
+      "random_seed": 17584355155638533237,
+      "ssim": 0.12419929845998494,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.353759071635177,
+        "gain": 0.43521487932931446,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.356893269816275
+      }
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "city": "Birmingham",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/03_015_Birmingham_r11_t02_w001.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/03_015_Birmingham_r11_t02_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/03_015_Birmingham_r11_t02_w001.png",
+      "input_sha256": "9b97f0d137924545c0291541636341b5f86be2d785e4cceb0eb152d8ff00c27c",
+      "output_sha256": "ae57e7fd66196a73588ccdfd362c55b66879edda03bc28a59f499dcb6ab7aa8d",
+      "random_seed": 17584355155638533237,
+      "ssim": 0.030509808100586445,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 3.15988679312573,
+        "gain": 0.2741719034634516,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.7955618140232503
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "b51300b079a399ab6d4fe29d7a813cfefafb1a3df7ef58a6134b4bb50bd12b8d",
+      "random_seed": 15781574169371804735,
+      "ssim": 0.8596095847746524,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 130,
+        "streak_slant": 0.5155686841069824,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3646697998046875
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "001793960a3d888b0a1c7651d42d6d0ea05c8176430a34ac732f08d2ddbdb587",
+      "random_seed": 15781574169371804735,
+      "ssim": 0.6504934404897368,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 232,
+        "streak_slant": 0.5155686841069824,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.5685577392578125
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "a8482f20f96a32698c74ab2dc2ab3ca4c11ccc0fcdf0145b807353e554b0259e",
+      "random_seed": 15781574169371804735,
+      "ssim": 0.49204609068395316,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 314,
+        "streak_slant": 0.5155686841069824,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.7263946533203125
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "907b75ef4369b3fc6330c2bbcd8f1ffa5b09bb77d75bb6b160a04426388bdb18",
+      "random_seed": 7004133506356949825,
+      "ssim": 0.7999978740568228,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6849924245186945,
+        "transmission_range": [
+          0.5649924278259277,
+          0.8049924373626709
+        ],
+        "blur_sigma": 0.35312279547607417
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "127dcb07a22be2b0858f88c3ae83862a5ce86ce960edcde1d9a7a830f9f22455",
+      "random_seed": 7004133506356949825,
+      "ssim": 0.5446261873631805,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.44284848516422226,
+        "transmission_range": [
+          0.2828484773635864,
+          0.602848470211029
+        ],
+        "blur_sigma": 0.7540150227549526
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "b6a0a2211c5dfd027355469b549c2cb0eaa76ccbb79f27380babd7a9512aa7a7",
+      "random_seed": 7004133506356949825,
+      "ssim": 0.40962935755934193,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.29499242451869445,
+        "transmission_range": [
+          0.13499242067337036,
+          0.454992413520813
+        ],
+        "blur_sigma": 1.004907250033831
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "08fcbb2ea5c753ab6555526bacc71d1b595e4b774e25ac5791e9676cf990903a",
+      "random_seed": 2794618192335926084,
+      "ssim": 0.7610051229088466,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.06289203464984894,
+          "roof": 0.3169593811035156,
+          "vegetation": 0.0004529737925622612,
+          "other": 0.6196956634521484
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 20
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "37ba3847f301a9a7042ae5ba06fb28d4521aee0c45b571e48a228f8ea7ede839",
+      "random_seed": 2794618192335926084,
+      "ssim": 0.7031141448168275,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.06289203464984894,
+          "roof": 0.3169593811035156,
+          "vegetation": 0.0004529737925622612,
+          "other": 0.6196956634521484
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 31
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "08245b6220b5a24187a7da3d2ce29cf6d73adb1ff550f41f83ae49758157ac07",
+      "random_seed": 2794618192335926084,
+      "ssim": 0.6437614645018064,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.06289203464984894,
+          "roof": 0.3169593811035156,
+          "vegetation": 0.0004529737925622612,
+          "other": 0.6196956634521484
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 54
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "bb252bb08be752350a90518326adb2f6420db5fb16a0ed800f83a0b11e00ce58",
+      "random_seed": 5025725495311149784,
+      "ssim": 0.5967428336480337,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.6363085100318104,
+        "gain": 0.7920101412921139,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.5550197863400271
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "b64876a519a66bc28c91ccb2e953b2e6d8e76331b47389cd96b2ff33bb25507b",
+      "random_seed": 5025725495311149784,
+      "ssim": 0.24486048745928413,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.337583585759729,
+        "gain": 0.550010865670122,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.017027700876038
+      }
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "city": "LasVegas",
+      "altitude_agl_m": 50.0,
+      "clean_image": "clean/04_020_LasVegas_r00_t00_w005.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/04_020_LasVegas_r00_t00_w005.png",
+      "snow_surface_map": "diagnostics/snow_surface/04_020_LasVegas_r00_t00_w005.png",
+      "input_sha256": "0b42bd05969fdf642aa1cb5767b31833b44136c55481df2d6c1c76cf0462c5ac",
+      "output_sha256": "634568c3e633aed18281192d8198b5e09ad6cc251583fc64aacc8223641c13f0",
+      "random_seed": 5025725495311149784,
+      "ssim": 0.10327188142681488,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 3.138858661487648,
+        "gain": 0.3660086925360977,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.3100395726800542
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "351cdc3cb440061e6b0ed57b9f37189f6ba99d73d63db2a5266ebce847012d5c",
+      "random_seed": 742617006200028701,
+      "ssim": 0.842406494046711,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 150,
+        "streak_slant": -0.3476317664290254,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3647613525390625
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "7971d73ee6c71b1dfe14b635fc05ee31fa01f7c7046eef9604404245d1f2ac7d",
+      "random_seed": 742617006200028701,
+      "ssim": 0.5695958085982894,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 263,
+        "streak_slant": -0.3476317664290254,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.5719146728515625
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "99886d2a68650ae21d729a3590ad67506f7d64ce953f9c8499aa8d828ec40b3f",
+      "random_seed": 742617006200028701,
+      "ssim": 0.36785129262100985,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 357,
+        "streak_slant": -0.3476317664290254,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.72210693359375
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "cc095079df000a06c7c38d392ad2bef64bbc5363b5d2bcfdecd1bfc376477137",
+      "random_seed": 13818031951954038754,
+      "ssim": 0.8634064720277271,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6674976662665576,
+        "transmission_range": [
+          0.5474976897239685,
+          0.7874976992607117
+        ],
+        "blur_sigma": 0.398730655656362
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "78adc9306885d03db368a3a039894e65129585d8b166707911ed199cef38152e",
+      "random_seed": 13818031951954038754,
+      "ssim": 0.6164445194466289,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.4228544757332087,
+        "transmission_range": [
+          0.2628544867038727,
+          0.5828545093536377
+        ],
+        "blur_sigma": 0.8126537001296084
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "4d2b8ec0b2d13a5e502eadc04e7d5197ed39a9ef27f1ef8687d4cc76243c2acd",
+      "random_seed": 13818031951954038754,
+      "ssim": 0.45066776758668237,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.2774976662665576,
+        "transmission_range": [
+          0.11749768257141113,
+          0.43749767541885376
+        ],
+        "blur_sigma": 1.0765767446028547
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "20bb7537055f9809a6a390f2b5085711e6f1e1b5b28c3ededee58c719fc391bc",
+      "random_seed": 9467250100352381079,
+      "ssim": 0.8154785712204555,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.028458138927817345,
+          "roof": 0.5331352949142456,
+          "vegetation": 0.03616706281900406,
+          "other": 0.40223947167396545
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 18
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "75b4890e8cfef2b4cc73646ef579af93822351f8d5d23aa8c1431d0c35fc4cc3",
+      "random_seed": 9467250100352381079,
+      "ssim": 0.7605147711872319,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.028458138927817345,
+          "roof": 0.5331352949142456,
+          "vegetation": 0.03616706281900406,
+          "other": 0.40223947167396545
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 28
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "9e09c3b9865f3463342207185adaec8e9eac8da2119819c9ec9238a9532f29de",
+      "random_seed": 9467250100352381079,
+      "ssim": 0.7058123023978862,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.028458138927817345,
+          "roof": 0.5331352949142456,
+          "vegetation": 0.03616706281900406,
+          "other": 0.40223947167396545
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 50
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "4e00418cbe33f1479926f9e9d8ffc4aff012d2f81536c5765915e874adbba9c7",
+      "random_seed": 16732329435736430168,
+      "ssim": 0.6418752549054106,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.7216777218938837,
+        "gain": 0.7740121129795334,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.8137981951287059
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "188d40ad613294e5d4c1d484fe1ecf504e1411feaa1d8136bf4ddda243059d95",
+      "random_seed": 16732329435736430168,
+      "ssim": 0.2575319523518939,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.459539602705548,
+        "gain": 0.5307272639066429,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.3793174731801883
+      }
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "city": "Algiers",
+      "altitude_agl_m": 75.0,
+      "clean_image": "clean/05_026_Algiers_r01_t02_w003.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/05_026_Algiers_r01_t02_w003.png",
+      "snow_surface_map": "diagnostics/snow_surface/05_026_Algiers_r01_t02_w003.png",
+      "input_sha256": "9d1926be45b6fd2e10bc7ae2d8ae064ef114794f350576ace38eba604b4c43a2",
+      "output_sha256": "30b4f313d462f81ecd51e8015a78cb9a0473fe39bb51c8bd3bf6c27d477399a0",
+      "random_seed": 16732329435736430168,
+      "ssim": 0.09340716325202358,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 3.2974014835172127,
+        "gain": 0.3505818111253144,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.827596390257412
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "2b2aee9359c044cc944897700538e4234ad1ed6f23b681454f1917e452e94d5b",
+      "random_seed": 5004162960384969375,
+      "ssim": 0.8300817048760788,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 145,
+        "streak_slant": 0.1745382321674539,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.3639984130859375
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "257f8c385ace70c65ce8bdd011d985e36c1b9fd8d0d957ef0eddd6e3f98a644c",
+      "random_seed": 5004162960384969375,
+      "ssim": 0.5708134836474111,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 256,
+        "streak_slant": 0.1745382321674539,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.5772857666015625
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "be5a2bb16da60bc22f719ef4ae1a38997b4b3fd18e3864da7d42ea03510a475e",
+      "random_seed": 5004162960384969375,
+      "ssim": 0.3762485482160722,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 347,
+        "streak_slant": 0.1745382321674539,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.7264556884765625
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "4ccf77c0eafbc60638db739118488d57d4516c47c5e23aa028b436fd8f3d4320",
+      "random_seed": 9581501122271281410,
+      "ssim": 0.7235535392885143,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6050691098444888,
+        "transmission_range": [
+          0.4850690960884094,
+          0.7250691056251526
+        ],
+        "blur_sigma": 0.5152895206889313
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "2b8c6e110c6bfbdfec20427f06bb49f98bfcfec3c719adf2015acfa57c41a33a",
+      "random_seed": 9581501122271281410,
+      "ssim": 0.39186819619379126,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.35150755410798723,
+        "transmission_range": [
+          0.19150754809379578,
+          0.511507511138916
+        ],
+        "blur_sigma": 0.9625150980286259
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "5657d43c845bd278a1e2f7401894ad24783ebfc307ad0d9f5069f275590279e3",
+      "random_seed": 9581501122271281410,
+      "ssim": 0.2731062832445179,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.21506910984448882,
+        "transmission_range": [
+          0.05999999865889549,
+          0.37506911158561707
+        ],
+        "blur_sigma": 1.2597406753683207
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "93d4871f8f3c73f34679ee9b5df2b1f47a8b4940e01ddca5e87789c80d8672da",
+      "random_seed": 5115896784550595206,
+      "ssim": 0.8522836635420448,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.14109303057193756,
+          "roof": 0.25005975365638733,
+          "vegetation": 0.001122653833590448,
+          "other": 0.6077245473861694
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 19
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "262e90131d301f593f5db732e8f491bc9e926ebb8a02758dbfbbd262479b85d2",
+      "random_seed": 5115896784550595206,
+      "ssim": 0.793911797906078,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.14109303057193756,
+          "roof": 0.25005975365638733,
+          "vegetation": 0.001122653833590448,
+          "other": 0.6077245473861694
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 30
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "70d54701e2c4c9cb80c03c5c800374371874c6526a88d4e527e123fe4a01e66a",
+      "random_seed": 5115896784550595206,
+      "ssim": 0.723995235469229,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.14109303057193756,
+          "roof": 0.25005975365638733,
+          "vegetation": 0.001122653833590448,
+          "other": 0.6077245473861694
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 53
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "c6649ac48eefe5040cc62a525e6f09b0c78d18ed590356c6a65ad56f959252a6",
+      "random_seed": 15879729926017086952,
+      "ssim": 0.7073153393693666,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.4471553170379352,
+        "gain": 0.7714049053125768,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.8036979351819407
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "72c392747cd8dd8007956a09c6f1b1ce6b753360d978b4733b483f1e0fbf42f8",
+      "random_seed": 15879729926017086952,
+      "ssim": 0.27728314552657246,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.067364738625622,
+        "gain": 0.5279338271206179,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.365177109254717
+      }
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "city": "SanDiego",
+      "altitude_agl_m": 100.0,
+      "clean_image": "clean/06_021_SanDiego_r00_t00_w001.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/06_021_SanDiego_r00_t00_w001.png",
+      "snow_surface_map": "diagnostics/snow_surface/06_021_SanDiego_r00_t00_w001.png",
+      "input_sha256": "b708b0b71a1c19166ab31bd5dfe38482890b27e4301d0f3c4dfb4f7c071701d8",
+      "output_sha256": "00db6f14aa4aa48a2c061a4c167736628897a34c52b5462407dfb2317a6cef70",
+      "random_seed": 15879729926017086952,
+      "ssim": 0.09521665828640015,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.7875741602133086,
+        "gain": 0.3483470616964944,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.807395870363881
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "rain",
+      "severity": "mild",
+      "weather_image": "weather/rain/mild/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "0ee2113548df309def5769ae32ac78261a373da87a39b6f63d9b16db19779d05",
+      "random_seed": 2945308028500717825,
+      "ssim": 0.8332915359784915,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.3,
+        "anisotropic_runoff": true,
+        "streak_count": 145,
+        "streak_slant": -0.26936914228550224,
+        "streak_alpha": 0.3,
+        "film_strength": 0.58,
+        "lens_coverage_fraction": 0.351837158203125
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "rain",
+      "severity": "moderate",
+      "weather_image": "weather/rain/moderate/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "ab59f409098bdf9616bf6780ef7836cdae81fee9a959b3e3b7413368b95089af",
+      "random_seed": 2945308028500717825,
+      "ssim": 0.5652916498448534,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.49,
+        "anisotropic_runoff": true,
+        "streak_count": 255,
+        "streak_slant": -0.26936914228550224,
+        "streak_alpha": 0.35,
+        "film_strength": 0.79,
+        "lens_coverage_fraction": 0.55877685546875
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "rain",
+      "severity": "heavy",
+      "weather_image": "weather/rain/heavy/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "49e324e21b26b192676f391d57b35119cd8e7f0c2d8e1027f19f7c4862c5a72c",
+      "random_seed": 2945308028500717825,
+      "ssim": 0.3798736367249726,
+      "parameters": {
+        "model": "connected_irregular_lens_film",
+        "target_film_coverage": 0.65,
+        "anisotropic_runoff": true,
+        "streak_count": 346,
+        "streak_slant": -0.26936914228550224,
+        "streak_alpha": 0.38,
+        "film_strength": 0.92,
+        "lens_coverage_fraction": 0.716033935546875
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "fog",
+      "severity": "mild",
+      "weather_image": "weather/fog/mild/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "41d42b65e208b89fa8125b2ab5ecf5e618f15d495918f38a7255143e9755836d",
+      "random_seed": 11536546223514386583,
+      "ssim": 0.7409990030117436,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.6071263848741801,
+        "transmission_range": [
+          0.48712635040283203,
+          0.7271263599395752
+        ],
+        "blur_sigma": 0.5398707030660468
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "fog",
+      "severity": "moderate",
+      "weather_image": "weather/fog/moderate/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "da2344f644da97af31510f9ada36847756495f19b1cf0683f57bd3da0b3925cb",
+      "random_seed": 11536546223514386583,
+      "ssim": 0.4091099117405634,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.35385872557049153,
+        "transmission_range": [
+          0.19385874271392822,
+          0.5138587355613708
+        ],
+        "blur_sigma": 0.9941194753706316
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "fog",
+      "severity": "heavy",
+      "weather_image": "weather/fog/heavy/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "c2b352d4e1eceb1ea0e2237710dba30ce4f275302d8ca9dced75f380c376b148",
+      "random_seed": 11536546223514386583,
+      "ssim": 0.28746512589891776,
+      "parameters": {
+        "model": "inhomogeneous_scattering",
+        "base_transmission": 0.21712638487418007,
+        "transmission_range": [
+          0.05999999865889549,
+          0.37712639570236206
+        ],
+        "blur_sigma": 1.2983682476752165
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "snow",
+      "severity": "mild",
+      "weather_image": "weather/snow/mild/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "81de1f3bee305ed8677a7f9e0170f7d4a4a77b5bfbeb64e1f83e12a11e29bea7",
+      "random_seed": 10517107017070333150,
+      "ssim": 0.8724262432226776,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.32,
+          "roof": 0.88,
+          "vegetation": 0.5,
+          "other": 0.56
+        },
+        "thickness_variation": 0.055,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.1102762520313263,
+          "roof": 0.2874126732349396,
+          "vegetation": 0.013410277664661407,
+          "other": 0.5889008045196533
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 26
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "snow",
+      "severity": "moderate",
+      "weather_image": "weather/snow/moderate/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "e4db0486b387d0d5a02c9725642ca7187986310b28ce108157de013884f1d15d",
+      "random_seed": 10517107017070333150,
+      "ssim": 0.818520519380261,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.48,
+          "roof": 0.98,
+          "vegetation": 0.68,
+          "other": 0.75
+        },
+        "thickness_variation": 0.06,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.1102762520313263,
+          "roof": 0.2874126732349396,
+          "vegetation": 0.013410277664661407,
+          "other": 0.5889008045196533
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 39
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "snow",
+      "severity": "heavy",
+      "weather_image": "weather/snow/heavy/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "58d7143b0c2596c9e99b5550635c5b1611df95dc0077cff2336efb8bd97731e6",
+      "random_seed": 10517107017070333150,
+      "ssim": 0.7505535250013259,
+      "parameters": {
+        "model": "continuous_surface_accumulation_with_sparse_flakes",
+        "class_layer_alpha": {
+          "road": 0.72,
+          "roof": 1.0,
+          "vegetation": 0.9,
+          "other": 0.96
+        },
+        "thickness_variation": 0.07,
+        "realized_alpha_gt_0.35": 1.0,
+        "mean_surface_weights": {
+          "road": 0.1102762520313263,
+          "roof": 0.2874126732349396,
+          "vegetation": 0.013410277664661407,
+          "other": 0.5889008045196533
+        },
+        "source_shadow_policy": "preserve",
+        "airborne_flake_count": 66
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "dark",
+      "severity": "mild",
+      "weather_image": "weather/dark/mild/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "09dbcde7a4491ee0f6eb57cf56b0475d8eb51efb0ea889a2a5e51beb2054a144",
+      "random_seed": 13734687883674973713,
+      "ssim": 0.7662103414700452,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 1.4237446644947607,
+        "gain": 0.8122861916410581,
+        "illumination_range": [
+          0.7599999904632568,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.46117322496324936
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "dark",
+      "severity": "moderate",
+      "weather_image": "weather/dark/moderate/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "978675fcc0f736170ac4d2a54112f43f7de96e6f9ff1e35b590c5854a9de752f",
+      "random_seed": 13734687883674973713,
+      "ssim": 0.3333445762421688,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.0339209492782295,
+        "gain": 0.5717352053297051,
+        "illumination_range": [
+          0.550000011920929,
+          1.0
+        ],
+        "noise_sigma_8bit": 0.8856425149485492
+      }
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "city": "Darwin",
+      "altitude_agl_m": 125.0,
+      "clean_image": "clean/07_030_Darwin_r10_t02_w004.png",
+      "weather": "dark",
+      "severity": "heavy",
+      "weather_image": "weather/dark/heavy/07_030_Darwin_r10_t02_w004.png",
+      "snow_surface_map": "diagnostics/snow_surface/07_030_Darwin_r10_t02_w004.png",
+      "input_sha256": "d1c7406e1436ea1cfa289be0e2451ff48ce5716af261063b124ad24afb7b7ba0",
+      "output_sha256": "efc0d1da6ff0f2cd8ecd962c3086ad65e6ee8c5ab124cffb52fa0a67685e9643",
+      "random_seed": 13734687883674973713,
+      "ssim": 0.1176431518284032,
+      "parameters": {
+        "model": "nonuniform_low_light",
+        "gamma": 2.7440972340616985,
+        "gain": 0.38338816426376415,
+        "illumination_range": [
+          0.4300000071525574,
+          1.0
+        ],
+        "noise_sigma_8bit": 1.1223464499264986
+      }
+    }
+  ]
+}

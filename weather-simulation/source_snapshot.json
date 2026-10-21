@@ -1,0 +1,33 @@
+{
+  "source": "AGL/WeatherSim",
+  "prepared_on": "2026-10-21",
+  "preset_id": "weather_levels_v2_final_20260917",
+  "source_changes": {
+    "calibrate_weather_levels_v2.py": {
+      "source_sha256": "6138a7b8e74ace6014b159d200f9e3803111fc5d6e1b317696c5462f85d1194a",
+      "release_sha256": "765c4f4dfc99476a0abdba3385d5584b1b8d72479346d9b773d494a640899780",
+      "change": "portable default data/output paths; omit unknown altitude in contact-sheet captions; weather algorithm unchanged"
+    },
+    "generate_cityrsi_for_loc_weather_v2.py": {
+      "source_sha256": "18cab265ca5d9875ba76b90eebdb85a2260f3dd08d72db0fcd2552436df64f15",
+      "release_sha256": "e54c721eff69c096b62e69f7d0b75ba6d2c0b56ba7452e717f8352a7f3d57f26",
+      "change": "portable default data/output paths only"
+    },
+    "generate_cityrsi_allweather.py": {
+      "source_sha256": "610adacc75589b436554bbc2c5b0ced901b8962488b81b7a89a6293db97eea74",
+      "release_sha256": "5a8259180a513d8b7253baba34cd0eb50286ed7524dd10d45b2c4de957520842",
+      "change": "portable default data/output paths only"
+    },
+    "generate_cityrsi_test_weather_grid.py": {
+      "source_sha256": "415d7eb0dee3cd63e7188d8e8109b2c92390741124b729cbf2502d0a5d38ed7d",
+      "release_sha256": "96a69a7452cef80dd161bc7f67d7e15821e7653e025d10e68d6a1a7c71d1c4b3",
+      "change": "portable default data/output paths only"
+    },
+    "apply_route_weather_cityrsi_v2.py": {
+      "source_sha256": "8f1d331074b377c517289c048caee7a9b5616b5edcccf980a582eca87f14683e",
+      "release_sha256": "3f74f3346d2de4c85449d94186da7dfef4f7d520534bad45c77581fc67827aaa",
+      "change": "portable default data/output paths only"
+    }
+  },
+  "preset_sha256": "f47b146b114af6a69d2d0d52c1b736ab1531cf5351b3d25d8376659360002905"
+}

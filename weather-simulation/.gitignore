@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+output/
+*.log
+*.ckpt
+*.pth
+*.pt
+/examples/rendered/clean/
+/examples/rendered/weather/
+/examples/rendered/diagnostics/

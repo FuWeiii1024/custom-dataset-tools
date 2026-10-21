@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "parameter_fingerprint": "70bf12d7ba06aea8e3334063fbf567d3fe0864f2e4207173158f38a403d0f6b6",
+  "independent_pixel_exact_renders": 96,
+  "all_output_sha256_match": true,
+  "source_snapshot_hashes_match": true,
+  "weather_algorithm_functions_unchanged": true,
+  "python_modules_compile": 6
+}
