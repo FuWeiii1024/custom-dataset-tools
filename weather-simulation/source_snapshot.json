@@ -29,5 +29,13 @@
       "change": "portable default data/output paths only"
     }
   },
-  "preset_sha256": "f47b146b114af6a69d2d0d52c1b736ab1531cf5351b3d25d8376659360002905"
+  "preset_sha256": "f47b146b114af6a69d2d0d52c1b736ab1531cf5351b3d25d8376659360002905",
+  "additional_presets": {
+    "r2_weather_preview_final_20261209": {
+      "source": "R2-Weather/configs/weather_config.json",
+      "preset_sha256": "76b97c750181f83552e210215bfdaeb5555ffc0d45581080a9b71e71ce77f5cf",
+      "introduced_on": "2026-12-09",
+      "weather_algorithm_changed": false
+    }
+  }
 }

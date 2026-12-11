@@ -13,7 +13,7 @@ import cv2
 import numpy as np
 import PIL
 import skimage
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from calibrate_weather_levels_v2 import (
     DARK, DEGRADE, FOG, RAIN, SEVERITIES, SNOW, WEATHERS,
@@ -24,10 +24,48 @@ from generate_cityrsi_for_loc_weather_v2 import canonical_parameters, fingerprin
 ROOT = Path(__file__).resolve().parent
 DEFAULT_PRESET = ROOT / "configs/weather_levels_v2_final_20260917.json"
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".webp", ".bmp"}
+CONDITION_ORDER = ["clear"] + [
+    f"{weather}/{level}" for weather in ("rain", "snow", "fog", "dark") for level in SEVERITIES
+]
 
 
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def condition_sheets(records: list[dict], output: Path, tile: int = 192) -> list[dict]:
+    """Show Clear once and each of the twelve weather conditions once."""
+    samples = sorted({record["sample_index"] for record in records})
+    overview = Image.new("RGB", (13 * tile, 40 + len(samples) * (tile + 28)), "white")
+    draw = ImageDraw.Draw(overview)
+    for column, label in enumerate(CONDITION_ORDER):
+        draw.text((column * tile + 6, 12), label, fill="black")
+    sheets = []
+    for row, sample_index in enumerate(samples):
+        items = {(r["weather"], r["severity"]): r for r in records if r["sample_index"] == sample_index}
+        first = items[("rain", "mild")]
+        paths = [first["clean_image"]] + [items[tuple(label.split("/"))]["weather_image"] for label in CONDITION_ORDER[1:]]
+        panel = Image.new("RGB", (4 * tile, 40 + 4 * (tile + 28)), "white")
+        panel_draw = ImageDraw.Draw(panel)
+        panel_draw.text((6, 12), first["sample_id"], fill="black")
+        for column, (label, relative) in enumerate(zip(CONDITION_ORDER, paths)):
+            with Image.open(output / relative) as im:
+                thumb = im.convert("RGB")
+                thumb.thumbnail((tile, tile), Image.Resampling.LANCZOS)
+            overview.paste(thumb, (column * tile + (tile - thumb.width) // 2,
+                                   40 + row * (tile + 28) + (tile - thumb.height) // 2))
+            panel_row, panel_col = (0, 0) if column == 0 else divmod(column - 1, 3)
+            if column:
+                panel_col += 1
+            x, y = panel_col * tile, 40 + panel_row * (tile + 28)
+            panel_draw.text((x + 6, y + 5), label, fill="black")
+            panel.paste(thumb, (x + (tile - thumb.width) // 2, y + 28 + (tile - thumb.height) // 2))
+        draw.text((6, 40 + row * (tile + 28) + tile + 5), first["sample_id"], fill="black")
+        filename = f"sample_{sample_index:02d}_13_conditions.jpg"
+        panel.save(output / filename, quality=95, subsampling=0)
+        sheets.append({"sample_id": first["sample_id"], "image": filename})
+    overview.save(output / "overview_13_conditions.jpg", quality=95, subsampling=0)
+    return sheets
 
 
 def main() -> None:
@@ -102,11 +140,13 @@ def main() -> None:
                 })
 
     contact_sheets(records, output)
+    sheets = condition_sheets(records, output)
     manifest = {
         "preset_id": preset["preset_id"], "parameter_fingerprint": parameter_fingerprint,
         "preset_sha256": sha256(args.preset), "seed": args.seed,
         "sample_count": len(sources), "weather_image_count": len(records),
         "weather_types": list(WEATHERS), "severity_levels": list(SEVERITIES),
+        "condition_order": CONDITION_ORDER, "condition_sheets": sheets,
         "image_format": "lossless PNG (dataset generators use JPEG quality=95, subsampling=0)",
         "environment": {
             "python": platform.python_version(), "numpy": np.__version__,

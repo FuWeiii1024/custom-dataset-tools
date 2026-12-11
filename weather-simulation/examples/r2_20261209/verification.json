@@ -1,0 +1,701 @@
+{
+  "status": "pass",
+  "preset_matches_recorded_r2_file": true,
+  "independent_example_reproductions": 96,
+  "all_example_hashes_and_params_match": true,
+  "formal_low_light_reproductions": [
+    {
+      "weather_id": 10,
+      "sample_id": "AV-2023-03-16-18-04-01-00575",
+      "png_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather_id": 11,
+      "sample_id": "AV-2023-03-18-16-30-27-00204",
+      "png_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather_id": 12,
+      "sample_id": "AV-query_images_3-00000",
+      "png_sha256_matches": true,
+      "actual_params_match": true
+    }
+  ],
+  "formal_dataset_modified": false,
+  "examples": [
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "025_Curitiba_r01_t00_w007",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "003_Hangzhou_r11_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "004_Karachi_r11_t01_w002",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "015_Birmingham_r11_t02_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "020_LasVegas_r00_t00_w005",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "026_Algiers_r01_t02_w003",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "021_SanDiego_r00_t00_w001",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "mild",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "moderate",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "rain",
+      "severity": "heavy",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "mild",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "moderate",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "fog",
+      "severity": "heavy",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "mild",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "moderate",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "snow",
+      "severity": "heavy",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "mild",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "moderate",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    },
+    {
+      "weather": "dark",
+      "severity": "heavy",
+      "sample_id": "030_Darwin_r10_t02_w004",
+      "output_sha256_matches": true,
+      "actual_params_match": true
+    }
+  ]
+}
