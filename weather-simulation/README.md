@@ -8,6 +8,57 @@
 70bf12d7ba06aea8e3334063fbf567d3fe0864f2e4207173158f38a403d0f6b6
 ```
 
+## R2 参数版本与 13 档效果图
+
+新增 [`r2_weather_preview_final_20261209`](configs/r2_weather_preview_final_20261209.json)，按 R2-Weather 正式生成记录原样保存。旧 CityRSI 配置和默认行为保持不变，通过 `--preset` 显式选择 R2 版本。
+
+| 重度暗光参数 | 旧 CityRSI 默认配置 | R2 配置 |
+| --- | --- | --- |
+| gamma | 2.70–3.35 | 2.20–2.60 |
+| gain | 0.27–0.39 | 0.45–0.60 |
+
+其余天气及轻、中度暗光参数一致。R2 中、重度暗光的参数范围有重叠，单个样本的平均亮度可能不严格递减；这里保留正式集实际使用的参数和算法。
+
+新图覆盖 **13 种条件**：Clear 原图，以及 Rain、Snow、Fog、Low-light 各三档。每行使用同一张原图，列顺序为原图、雨三档、雪三档、雾三档、暗光三档。
+
+![R2 参数：八场景十三档总览](examples/r2_20261209/overview_13_conditions.jpg)
+
+[查看八张逐场景大图及复现记录](examples/r2_20261209/README.md) · [暗光八场景对比](examples/r2_20261209/overview_dark_levels.jpg)
+
+在 `weather-simulation/` 目录生成这组新图：
+
+```bash
+python generate_examples.py \
+  --preset configs/r2_weather_preview_final_20261209.json \
+  --seed 20260917 --output output/r2-preview
+```
+
+下方旧效果图使用旧 CityRSI 配置，作为原版本保留。两组示例均使用仓库自带的 8 张原图；演示随机种子与 R2 正式集逐样本种子不同，因此示例不是正式样本的逐像素副本。
+
+### 复现一条 R2 正式样本
+
+读取该正式记录的 `weather_seed`、`weather_intensity`、`clean_uav_path`，按记录的根目录解析原图路径；Low-light 对应工具名 `dark`。下例中的 `clean_path`、`weather_seed`、`severity` 由正式清单提供。所有天气表均显式加载 R2 配置：
+
+```python
+import json
+import numpy as np
+from PIL import Image
+import calibrate_weather_levels_v2 as weather
+
+preset = json.load(open("configs/r2_weather_preview_final_20261209.json"))
+for name in ("rain", "snow", "fog", "dark"):
+    table = getattr(weather, name.upper())
+    table.clear()
+    table.update(preset[name])
+clean = np.asarray(Image.open(clean_path).convert("RGB"), dtype=np.uint8)
+pixels, actual_params = weather.DEGRADE["dark"](
+    clean, severity.lower(), np.random.default_rng(weather_seed)
+)
+Image.fromarray(pixels).save("reproduced.png", optimize=False, compress_level=6)
+```
+
+逐像素复现还需使用相同原图、记录种子及依赖版本；新示例目录的验证记录同时列出三条正式暗光样本的只读复现结果。
+
 ## 模拟效果
 
 下图从上到下为雨、雾、雪、暗光，从左到右为原图、轻度、中度、重度。

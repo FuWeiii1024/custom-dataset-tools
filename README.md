@@ -69,6 +69,8 @@ python geo-tools/localization-visualization/plot_localization.py \
 
 天气总览：行依次为雨、雾、雪、暗光；列依次为原图、轻度、中度、重度。
 
+新增 [R2 参数与 13 档效果图](weather-simulation/README.md#r2-参数版本与-13-档效果图)：包含晴朗原图及四类天气各三档，并保留原 CityRSI 参数版本。
+
 ![天气模拟效果总览](weather-simulation/examples/rendered/overview_all_weather_levels.jpg)
 
 ## 原有脚本
